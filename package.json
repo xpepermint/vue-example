@@ -17,14 +17,14 @@
     "build": "npm run build:client; npm run build:server",
     "build:client": "node --harmony ./scripts/build.js client",
     "build:server": "node --harmony ./scripts/build.js server",
-    "start": "node --harmony --icu-data-dir=node_modules/icu4c-data ./scripts/start"
+    "start": "node --harmony --icu-data-dir=node_modules/full-icu ./scripts/start"
   },
   "author": "Kristijan Sedlak (Xpepermint)",
   "license": "MIT",
   "dependencies": {
     "express": "^5.0.0-alpha.2",
     "express-vue-builder": "^2.15.1",
-    "icu4c-data": "^0.58.2",
+    "full-icu": "^1.2.0",
     "rawmodel": "^1.5.0",
     "translated": "^0.3.0",
     "vue": "^2.1.8",
